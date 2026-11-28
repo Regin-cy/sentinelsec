@@ -98,3 +98,15 @@ O projeto não substitui uma auditoria profissional de segurança.
 Projeto desenvolvido como iniciativa de aprendizado e especialização em cibersegurança.
 
 **SentinelSec — Conhecimento para proteger.**
+
+## 🙏 Créditos e Agradecimentos
+
+O projeto **SentinelSec** foi desenvolvido a partir do **[DIO Agent](https://github.com/digitalinnovationone/dio-agent)**, projeto original disponibilizado pela Digital Innovation One (DIO).
+
+A estrutura inicial e os recursos do projeto original serviram como base para o desenvolvimento do SentinelSec. A partir dessa base, foram realizadas personalizações, adaptações e implementações próprias, incluindo uma nova identidade, documentação, metodologia de análise de segurança e um laboratório prático em Python.
+
+Agradeço à **DIO** pela disponibilização do projeto original e pela oportunidade de utilizar essa base como parte do meu processo de aprendizado e desenvolvimento em tecnologia e cibersegurança.
+
+**Projeto original:** https://github.com/digitalinnovationone/dio-agent
+
+**Projeto personalizado:** https://github.com/Regin-cy/SentinelSec
